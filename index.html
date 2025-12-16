@@ -19,22 +19,37 @@
   </head>
 
   <body>
-    <header class="sticky">
+    <header id="sticky">
         <div class = "navigation">
+
+<!-- Hamburger Menu Icon -->
+            <!--The"menu-toggle' class is used to control the display of the icon-->
+            <i class="fas fa-bars menu-toggle" onclick ="toggleMenu()"></i>
+
             <div class="top-menu">
                 <ul>
                     <li><a href="#" class="home">Home</a></li>
-                    <li><a href="#" class="case_studies">Case Studies</a></li>
-                    <li><a href="#" class="testimonials">Testimonials</a></li>
-                    <li><a href="#" class="recent_work">Recent Work</a></li>
-                    <li><a href="#" class="touch">Get In Touch</a>
+                    <li><a href="#case_studies" class="case_studies">Case Studies</a></li>
+                    <li><a href="#testimonials" class="tests">Testimonials</a></li>
+                    <li><a href="#recent_work" class="recent_work">Recent Work</a></li>
+                    <li><a href="#contact" class="touch">Get In Touch</a></li>
                 </ul>
             </div>
 
+           <!--Javascript for Toggling the Menu-->
+            <script>
+                function toggleMenu() {
+                    const topMenu = document.querySelector(".top-menu");
+                    topMenu.classList.toggle("active");           /*Adds or removes the "active" class on each click*/
+                }
+            </script>
+
             <div class="right-side">
-                    <a href="https://www.linkedin.com/in/merrieca-wilson-11a171245/" target="_blank">
-                    <i class="bx bxl-linkedin-square"></i></a>
-                    <a href="https://github.com/ometz-lev" target="_blank"><i class="bx bxl-github"></i></a>
+                <a href="https://www.linkedin.com/in/merrieca-wilson-11a171245/" target="_blank" aria-label="Linkedin Profile">
+                <i class="bx bxl-linkedin-square"></i></a>
+                <a href="https://github.com/ometz-lev" target="_blank" aria-label="GitHub Profile">
+                    <i class="bx bxl-github"></i>
+                </a>
             </div>
         </div>
 
@@ -85,7 +100,7 @@
         </div>
     </header>
 
-    <section class="case_studies">
+    <section id="case_studies">
         <div class="heading">
             <h2>Case Studies</h2>
         </div>
@@ -97,8 +112,7 @@
             </p>
         </div>
 
-        <div class="work1">
-            
+            <div class="work"> 
                 <div class="tag">
                     <h4>Fintech</h4>
                 </div>
@@ -112,7 +126,7 @@
                     consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
                     sed do eiusmod tempor incididunt ut labore et dolore magna. 
 
-                    <img src="img/image 2.png" alt="Image 2">
+                    <img src="img/image 1.png" alt="Image 1">
                     </p>
                 </div>
 
@@ -120,15 +134,14 @@
                     <div class="btn">
                         <a href="#" class="text">View Case Study</a>
                         <img src="img/Vector.png" alt="Vector">
-                       
                     </div>
                 </div>
-        </div>
+            </div>
 
+            <div class="work1">
+                <img src="img/image 2.png" class="image1" alt="Image 2"> 
 
-        <div class="work2">
-            
-                <div class="tag">
+                <div class="tag1">    
                     <h4>Edtech</h4>
                 </div>
 
@@ -140,24 +153,47 @@
                     <p>Solving user & business problems since last 15+ years.Lorem ipsum dolor sit amet, 
                     consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
                     sed do eiusmod tempor incididunt ut labore et dolore magna. 
-
-                    <img src="img/image 2.png" alt="Image 2">
                     </p>
                 </div>
 
-                <div class="call-action">
+                <div class="call-action1">
                     <div class="btn">
                         <a href="#" class="text">View Case Study</a>
                         <img src="img/Vector.png" alt="Vector">
-                       
                     </div>
                 </div>
-        </div>
+            </div>
 
+            <div class="work2">                
+                <div class="tag2">
+                    <h4>Pharma</h4>
+                </div>
+
+                <div class="role">
+                    <h3>Senior Actuarial Analyst</h3>
+                <div>
+
+                <div class="desc">
+                    <p>Solving user & business problems since last 15+ years.Lorem ipsum dolor sit amet, 
+                    consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                    sed do eiusmod tempor incididunt ut labore et dolore magna. 
+
+                    <img src="img/image 3.png" alt="Image 3">
+                    </p>
+                </div>
+
+                <div class="call-action2">
+                    <div class="btn">
+                        <a href="#" class="text">View Case Study</a>
+                        <img src="img/Vector.png" alt="Vector">
+                        
+                    </div>
+                </div>
+            </div>  
     </section>
 
     <!---Client's Testimonials-->
-    <section class="testimonials">
+    <section id="testimonials">
         <div class="heading">
             <h2>Testimonials</h2>
         </div>
@@ -167,26 +203,190 @@
                 sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
         </div>
 
-        <div class="quote"> 
-            <p>“</p>
-        </div>
+        <div class="first">
+            <div class="box1">
+                <div class="quotation"> 
+                    <p>“</p>
+                </div>
 
-        <div class="testimonial1">
-            <div class="text">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
-                    sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
-            </div>
+                <div class="testimonial1">
+                    <div class="text">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
+                    </div>
 
-            <div class="box">
-                <img src="img/Client photo 1.png" alt="Client Photo 1">
+                    <div class="box">
+                        <img src="img/Client photo 1.png" alt="Client Photo 1">
 
-                <div class="name">
-                    <h4>Client Name</h4>
+                        <div class="name">
+                            <h4>Client Name</h4>
+                        </div>
+                    </div>
                 </div>
             </div>
 
+            <div class="box2">
+                <div class="quotation"> 
+                    <p>“</p>
+                </div>
+
+                <div class="testimonial1">
+                    <div class="text">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
+                    </div>
+
+                    <div class="box">
+                        <img src="img/Client photo 2.png" alt="Client Photo 2">
+
+                        <div class="name">
+                            <h4>Client Name</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
 
+        <div class="first">
+            <div class="box1">
+                <div class="quotation"> 
+                    <p>“</p>
+                </div>
+
+                <div class="testimonial1">
+                    <div class="text">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
+                    </div>
+
+                    <div class="box">
+                        <img src="img/Client photo 3.png" alt="Client Photo 3">
+
+                        <div class="name">
+                            <h4>Client Name</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box2">
+                <div class="quotation"> 
+                    <p>“</p>
+                </div>
+
+                <div class="testimonial1">
+                    <div class="text">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
+                    </div>
+
+                    <div class="box">
+                        <img src="img/Client photo 4.png" alt="Client Photo 4">
+
+                        <div class="name">
+                            <h4>Client Name</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
+
+    <section id="recent_work">
+        <h2>Recent work</h2>
+
+        <div class="subtext">
+            <p>Current assignment with Food for the Hungry: Executes ~100 daily outbound calls to donors, 
+            facilitating account updates and payment processing while maintaining 100% data accuracy in 
+            Salesforce CRM.</p>
+        </div>
+
+        <div class="content_box">
+
+            <img src="img/Call to action1.png" class = "vector1" alt="Call to Action1">
+
+            <div class="content1">
+                <div class="box">
+                    <img src="img/Work 1.png" alt="Work 1">
+                    <h3>Randstad</h3>
+                    <p>Labore et dolore magna aliqua. sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+                </div>
+
+                <div class="call-action">
+                    <div class="btn">
+                        <a href="#" class="text">Know more</a>
+                        <img src="img/Vector.png" alt="Vector">
+                    </div>
+                </div>
+            </div>
+
+            <div class="content2">
+                <div class="box">
+                    <img src="img/Work 2.png" alt="Work 2">
+                    <h3>Chase</h3>
+                    <p>Labore et dolore magna aliqua. sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+                </div>
+
+                <div class="call-action">
+                    <div class="btn">
+                        <a href="#" class="text">Know more</a>
+                        <img src="img/Vector.png" alt="Vector">
+                    </div>
+                </div>  
+            </div>
+
+            <img src="img/Call to action2.png" class="vector2" alt="Call to Action2">
+
+        </div>    
+    </section>
+
+    <section id="contact">
+
+        <h2>Get In Touch</h2>
+
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
+
+        <div class="email">
+            <h5>Email</h5>
+            <div class="form-box">
+                <form>
+                    <input type="email" placeholder="Please enter your email" required />
+                </form>
+            </div>
+        </div>
+
+        <div class="mobile">
+            <h5>Mobile</h5>
+            <div class="form-box">
+                <form>
+                    <input type="mobile" placeholder="Enter Mobile" required />
+                </form>
+            </div>
+
+        <div class="message">
+            <h5>Message</h5>
+            <div class="form-box">
+                <form>
+                    <input type="message" placeholder="Enter your message" required />
+                </form>
+            </div>
+        </div>
+
+        <div class="call-action">
+            <div class="btn">
+                <a href="#" class="text">Submit</a>
+                <img src="img/Vector.png" alt="Vector">
+            </div>
+        </div> 
+    </section>
+
+    <div class="footer">
+        <div class="box">
+            <p>Made with <i class="fas fa-heart"></i></p>
+
+            <a href="#sticky">Go to Home Page</a>
+        </div>
+    </div>
   </body>
 </html>
