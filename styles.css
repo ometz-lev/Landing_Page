@@ -1011,7 +1011,7 @@ input[type="message"] {
 
 
     .top-menu {
-    display: none;
+    display: none;                              /*Display none on desktop view*/
     position: absolute;
     top: 70px;
     left: 0;
